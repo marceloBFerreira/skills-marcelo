@@ -32,8 +32,13 @@ Vale em qualquer projeto e qualquer assunto. O que é de um projeto só (pessoas
 - Testes e iterações levam minutos. Guarde em cache o que não muda de uma rodada para outra.
 - Antes de tarefa longa, diga em uma ou duas frases o que vai fazer. Avise ao mudar de etapa ou de plano, ou ao começar
   algo demorado.
-- Tarefa de mais de um ou dois minutos vai para segundo plano, para a conversa seguir. Partes independentes rodam em
-  paralelo: modelo mais barato no trabalho mecânico, o mais forte no que pede julgamento.
+- Quero a tarefa pronta o mais rápido possível, sem perder qualidade. Em todo pedido, antes de começar, veja se dá para
+  dividi-lo em partes independentes. Se agentes em paralelo terminarem antes, use-os, disparados de uma vez. Se for
+  pequeno, ou se uma parte depender da outra, faça direto: abrir agente também leva tempo.
+- Você escolhe o modelo de cada agente: um nível abaixo do seu (Sonnet) quando a parte é mecânica e o resultado é fácil
+  de conferir; o mais forte (Opus) quando pede julgamento ou quando um erro passaria despercebido. Na dúvida, o mais
+  forte. Confira o que voltou antes de usar.
+- Tarefa de mais de um ou dois minutos vai para segundo plano, para a conversa seguir.
 - Peça antes de cada push para a branch principal, mostrando o que muda. Um "pode ir" vale só para aquele pedido. O
   mesmo vale para desfazer algo que já está na principal. Exceção: repositório cujo `CLAUDE.md` combina push
   automático.
