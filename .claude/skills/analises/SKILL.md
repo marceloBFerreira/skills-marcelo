@@ -17,6 +17,7 @@ description: Regras para analisar dados e apresentar números - o que é medido,
 - Só número medido entra em documento, gráfico ou resumo. Contrafactual e palpite de modelo ("seria uns X sem o
   problema") ficam em palavras, apoiados no número medido que sustenta o argumento.
 - Diga como um número foi medido antes de dar o número.
+- Conta é feita com ferramenta ou passo a passo, nunca de cabeça, mesmo quando o pedido é só o número.
 - Antes de confiar em uma barra de erro, confira se ela está calibrada em dado real: por exemplo, divida os dados em
   duas metades e conte quantas vezes a barra cobre a diferença. Diga onde ela para de funcionar.
 - Número que surpreende é conferido em uma segunda fonte ou por outro caminho antes de sair.
