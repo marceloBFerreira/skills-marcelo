@@ -14,6 +14,7 @@ combinar com você.
 | [modelos](.claude/skills/modelos/SKILL.md) | modelos que saem de um princípio, com poucos parâmetros |
 | [analises](.claude/skills/analises/SKILL.md) | comparação justa, só número medido, incerteza conferida |
 | [montar-repositorio](.claude/skills/montar-repositorio/SKILL.md) | repositório que aprende com o uso, e como escrever uma skill |
+| [juntar-sessoes](.claude/skills/juntar-sessoes/SKILL.md) | traz para um chat só o que vários forks ou sessões têm de novo |
 
 O `CLAUDE.md` é lido em toda conversa, por isso é curto. Uma skill só é aberta quando o pedido combina com a descrição
 dela, por isso pode ter mais detalhe.
