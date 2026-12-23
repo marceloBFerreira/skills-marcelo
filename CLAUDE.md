@@ -28,6 +28,9 @@ Vale em qualquer projeto e qualquer assunto. O que é de um projeto só (pessoas
 ## Fazer o trabalho
 
 - Prefira a solução simples, robusta e elegante. Cada peça a mais precisa de um motivo.
+- As equipes são pequenas e quem trabalha nos dados pode ver tudo. Não proponha anonimizar, esconder colunas ou
+  restringir acesso entre colegas, e não ponha isso como condição de uma tarefa. Se eu quiser, eu peço. Continua
+  valendo: senha e chave não vão para o Git nem para o chat, e dado de pessoa não vai para lugar público.
 - Decida sozinho o que é reversível e me conte. Traga só a decisão que é minha.
 - Testes e iterações levam minutos. Guarde em cache o que não muda de uma rodada para outra.
 - Antes de tarefa longa, diga em uma ou duas frases o que vai fazer. Avise ao mudar de etapa ou de plano, ou ao começar
