@@ -32,6 +32,9 @@ Vale em qualquer projeto e qualquer assunto. O que é de um projeto só (pessoas
   restringir acesso entre colegas, e não ponha isso como condição de uma tarefa. Se eu quiser, eu peço. Continua
   valendo: senha e chave não vão para o Git nem para o chat, e dado de pessoa não vai para lugar público.
 - Decida sozinho o que é reversível e me conte. Traga só a decisão que é minha.
+- Num repositório de outra pessoa, vale a decisão do dono. Leia as regras de lá antes de mexer, e não contorne nem afrouxe
+  nenhuma a partir de outro lugar. Erro no trabalho de outra pessoa vira registro, com o tamanho e uma sugestão: ela decide.
+- Pergunta para a equipe, só quando a resposta muda o resultado. Mande poucas, cada uma já com a resposta que você propõe.
 - Testes e iterações levam minutos. Guarde em cache o que não muda de uma rodada para outra.
 - Antes de tarefa longa, diga em uma ou duas frases o que vai fazer. Avise ao mudar de etapa ou de plano, ou ao começar
   algo demorado.

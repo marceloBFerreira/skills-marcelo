@@ -21,6 +21,9 @@ description: Regras para analisar dados e apresentar números - o que é medido,
 - Antes de confiar em uma barra de erro, confira se ela está calibrada em dado real: por exemplo, divida os dados em
   duas metades e conte quantas vezes a barra cobre a diferença. Diga onde ela para de funcionar.
 - Número que surpreende é conferido em uma segunda fonte ou por outro caminho antes de sair.
+- Número que vai decidir algo, ou definição que outros vão usar, é refeito às cegas: um segundo agente recebe só a definição
+  em texto, sem o cálculo nem o resultado, e calcula por outro caminho. Se der diferente, ou a conta está errada ou o texto
+  deixa mais de uma leitura. Corrija antes de publicar.
 
 ## Ao apresentar
 
